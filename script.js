@@ -12,27 +12,27 @@ function acceptCookies() {
 let galleries = [
     {
         images: [
-            "images/classic1.jpg",
-            "images/classic2.jpg",
-            "images/classic3.jpg"
+            "classic1.jpg",
+            "classic2.jpg",
+            "classic3.jpg"
         ],
         current: 0,
         id: "classic-gallery"
     },
     {
         images: [
-            "images/floral1.jpg",
-            "images/floral2.jpg",
-            "images/floral3.jpg"
+            "floral1.jpg",
+            "floral2.jpg",
+            "floral3.jpg"
         ],
         current: 0,
         id: "floral-gallery"
     },
     {
         images: [
-            "images/modern1.jpg",
-            "images/modern2.jpg",
-            "images/modern3.jpg"
+            "modern1.jpg",
+            "modern2.jpg",
+            "modern3.jpg"
         ],
         current: 0,
         id: "modern-gallery"
