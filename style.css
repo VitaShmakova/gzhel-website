@@ -103,7 +103,7 @@ body {
 /* HISTORY PAGE */
 
 .history-hero {
-    background-image: url("./images/history-bg.png");
+    background-image: url("history-bg.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
