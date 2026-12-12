@@ -6,9 +6,9 @@ Gzhel is a website dedicated to the traditional Russian art of white and blue ce
 - **History** - presents the history and development of Gzhel porcelain
 - **Collections** - showcases different styles of Gzhel ceramics through image galleries
 ## Technologies Used
-- HTML - website structure and content
-- CSS - colors, layout, typography
-- JavaScript - interactive image galleries and cookie notice
+- **HTML** - website structure and content
+- **CSS** - colors, layout, typography
+- **JavaScript** - interactive image galleries and cookie notice
 ## Website features
 - Navigation between 3 pages
 - Cookie notice
