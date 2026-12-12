@@ -21,4 +21,6 @@ I used Claude as a learning aid for:
 - finding the cause of broken images path (404 errors only on GitHub)
 - explaining a W3C validator error
 - a review of my CSS (duplicated rules, colours, structure)
+
+
 *I tested and applied the changes myself* 
