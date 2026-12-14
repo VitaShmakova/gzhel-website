@@ -202,13 +202,6 @@ body {
     border-bottom: 1px solid #d5d5d5;
 }
 
-.collection-item img {
-    flex: 0 0 40%;
-    width: 40%;
-    height: 340px;
-    object-fit: contain;
-}
-
 .collection-item > div {
     flex: 1;
     padding-top: 10px;
